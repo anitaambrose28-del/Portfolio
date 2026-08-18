@@ -51,7 +51,7 @@ export default function RootLayout({
             {/* Contact Button */}
             <a
               href="mailto:anitaambrose28@gmail.com"
-              className="rounded-full bg-green-200 px-5 py-2 text-sm font-medium text-green-900 transition-all duration-300 hover:bg-green-300 hover:shadow-md"
+              className="rounded-full bg-pink-200 px-5 py-2 text-sm font-medium text-green-900 transition-all duration-300 hover:bg-pink-300 hover:shadow-md"
             >
               Contact↗
             </a>

@@ -112,7 +112,7 @@ export default function Home() {
             href="https://github.com/anitaambrose28-del"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full rounded-full bg-green-200 px-5 py-3 text-center font-medium text-green-900 hover:bg-green-300 sm:w-auto"
+            className="w-full rounded-full bg-pink-200 px-5 py-3 text-center font-medium text-green-900 hover:bg-pink-300 sm:w-auto"
           >
             GitHub ↗
           </a>
@@ -122,7 +122,7 @@ export default function Home() {
             href="https://www.linkedin.com/in/anita-c-ambrose-940788407"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full rounded-full bg-green-200 px-5 py-3 text-center font-medium text-green-900 hover:bg-green-300 sm:w-auto"
+            className="w-full rounded-full bg-pink-200 px-5 py-3 text-center font-medium text-green-900 hover:bg-pink-300 sm:w-auto"
           >
             LinkedIn ↗
           </a>
@@ -130,7 +130,7 @@ export default function Home() {
 
           <a
             href="mailto:anitaambrose28@gmail.com"
-            className="w-full rounded-full bg-green-200 px-5 py-3 text-center font-medium text-green-900 hover:bg-green-300 sm:w-auto"
+            className="w-full rounded-full bg-pink-200 px-5 py-3 text-center font-medium text-green-900 hover:bg-pink-300 sm:w-auto"
           >
             Email ↗
           </a>
@@ -140,7 +140,7 @@ export default function Home() {
             href="/resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full rounded-full bg-green-200 px-5 py-3 text-center font-medium text-green-900 hover:bg-green-300 sm:w-auto"
+            className="w-full rounded-full bg-pink-200 px-5 py-3 text-center font-medium text-green-900 hover:bg-pink-300 sm:w-auto"
           >
             Resume ↗
           </a>
@@ -187,7 +187,7 @@ export default function Home() {
 
                   <span
                     key={tag}
-                    className="rounded-full bg-green-200 px-3 py-1 text-xs font-medium text-green-900"
+                    className="rounded-full bg-pink-200 px-3 py-1 text-xs font-medium text-green-900"
                   >
                     {tag}
                   </span>
@@ -247,7 +247,7 @@ export default function Home() {
 
                   <span
                     key={skill}
-                    className="rounded-full bg-green-200 px-3 py-1 text-sm font-medium text-green-900"
+                    className="rounded-full bg-pink-200 px-3 py-1 text-sm font-medium text-green-900"
                   >
                     {skill}
                   </span>
@@ -350,7 +350,7 @@ export default function Home() {
 
                   <div className="mt-5">
 
-                    <span className="rounded-full bg-green-200 px-3 py-1 text-sm font-medium text-green-900">
+                    <span className="rounded-full bg-pink-200 px-3 py-1 text-sm font-medium text-green-900">
                       {item.status}
                     </span>
 

@@ -20,16 +20,16 @@ export default function RootLayout({
     <html lang="en">
       <body className={geist.className}>
 
-        <nav className="sticky top-0 z-50 border-b border-gray-200 bg-white/80 backdrop-blur-md px-6 py-4">
-          <div className="mx-auto flex max-w-5xl items-center justify-between">
+        <nav className="sticky top-0 z-50 border-b border-gray-200 bg-white/80 px-4 py-3 backdrop-blur-md sm:px-6 sm:py-4">
+          <div className="mx-auto flex max-w-5xl flex-col items-center gap-3 sm:flex-row sm:justify-between">
 
             {/* Logo */}
-            <span className="text-lg font-semibold tracking-wide text-green-900">
+            <span className="text-center text-sm font-semibold tracking-wide text-green-900 sm:text-left sm:text-lg">
               <a href="#top">CHISOM ANITA AMBROSE</a>
             </span>
 
             {/* Navigation Links */}
- <div className="flex gap-12">
+ <div className="order-3 flex w-full justify-between gap-3 sm:order-none sm:w-auto sm:gap-8 lg:gap-12">
       {[
         ["Projects", "#projects"],
         ["Skills", "#skills"],
@@ -63,8 +63,8 @@ export default function RootLayout({
         <main>{children}</main>
 
         {/* FOOTER (ADDED CORRECTLY) */}
-        <footer className="border-t border-gray-100 mt-16 py-8 px-6">
-          <div className="max-w-4xl mx-auto flex items-center justify-between">
+        <footer className="mt-16 border-t border-gray-100 px-4 py-8 sm:px-6">
+          <div className="mx-auto flex max-w-4xl flex-col items-center gap-2 text-center sm:flex-row sm:justify-between sm:text-left">
             <span className="text-sm text-gray-400">
               © {new Date().getFullYear()} Anita Ambrose
             </span>

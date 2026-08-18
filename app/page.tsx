@@ -4,7 +4,7 @@ const projects = [
     description:
       "Designed and developed my personal portfolio to showcase my projects, skills, and accomplishments as I continue growing as a software developer.",
     tags: ["Next.js", "Tailwind CSS", "TypeScript"],
-    github: "https://github.com/yourusername/portfolio",
+    github: "https://github.com/anitaambrose28-del/Portfolio",
   },
   {
     title: "Professor Dotu: An AI Tutor",
@@ -84,20 +84,20 @@ const education = [
 
 export default function Home() {
   return (
-    <main className="mx-auto min-h-screen max-w-5xl bg-black px-6 py-16">
+    <main className="mx-auto min-h-screen max-w-5xl bg-black px-4 py-10 sm:px-6 sm:py-16">
 
       {/* HERO */}
-      <section className="mb-28">
+      <section className="mb-16 sm:mb-28">
 
         <p className="mb-3 text-sm font-medium text-green-400">
           Available for internships
         </p>
 
-        <h1 className="mb-6 text-6xl font-bold text-white">
+        <h1 className="mb-6 text-4xl font-bold leading-tight text-white sm:text-5xl md:text-6xl">
           About Me
         </h1>
 
-        <p className="mb-10 max-w-2xl text-lg leading-8 text-zinc-400">
+        <p className="mb-8 max-w-2xl text-base leading-7 text-zinc-400 sm:mb-10 sm:text-lg sm:leading-8">
           My name is Chisom Anita Ambrose, an undergraduate Computer Science
           student at the University of Prince Edward Island. I am passionate
           about AI software engineering, machine learning, and full-stack
@@ -106,13 +106,13 @@ export default function Home() {
         </p>
 
 
-        <div className="flex flex-wrap gap-4">
+        <div className="flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:gap-4">
 
           <a
             href="https://github.com/anitaambrose28-del"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-full bg-green-200 px-5 py-3 font-medium text-green-900 hover:bg-green-300"
+            className="w-full rounded-full bg-green-200 px-5 py-3 text-center font-medium text-green-900 hover:bg-green-300 sm:w-auto"
           >
             GitHub ↗
           </a>
@@ -122,15 +122,15 @@ export default function Home() {
             href="https://www.linkedin.com/in/anita-c-ambrose-940788407"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-full bg-green-200 px-5 py-3 font-medium text-green-900 hover:bg-green-300"
+            className="w-full rounded-full bg-green-200 px-5 py-3 text-center font-medium text-green-900 hover:bg-green-300 sm:w-auto"
           >
             LinkedIn ↗
           </a>
 
 
           <a
-            href="mailto:your@email.com"
-            className="rounded-full bg-green-200 px-5 py-3 font-medium text-green-900 hover:bg-green-300"
+            href="mailto:anitaambrose28@gmail.com"
+            className="w-full rounded-full bg-green-200 px-5 py-3 text-center font-medium text-green-900 hover:bg-green-300 sm:w-auto"
           >
             Email ↗
           </a>
@@ -140,7 +140,7 @@ export default function Home() {
             href="/resume.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            className="rounded-full bg-green-200 px-5 py-3 font-medium text-green-900 hover:bg-green-300"
+            className="w-full rounded-full bg-green-200 px-5 py-3 text-center font-medium text-green-900 hover:bg-green-300 sm:w-auto"
           >
             Resume ↗
           </a>
@@ -151,9 +151,9 @@ export default function Home() {
 
 
       {/* PROJECTS */}
-      <section id="projects" className="mb-28">
+      <section id="projects" className="mb-16 sm:mb-28">
 
-        <h2 className="mb-2 text-3xl font-semibold text-white">
+        <h2 className="mb-2 text-2xl font-semibold text-white sm:text-3xl">
           Projects
         </h2>
 
@@ -168,7 +168,7 @@ export default function Home() {
 
             <div
               key={project.title}
-              className="rounded-2xl border border-zinc-800 bg-zinc-900 p-6 hover:border-green-300"
+              className="rounded-2xl border border-zinc-800 bg-zinc-900 p-5 hover:border-green-300 sm:p-6"
             >
 
               <h3 className="mb-3 text-xl font-semibold text-white">
@@ -216,9 +216,9 @@ export default function Home() {
       </section>
       
       {/* SKILLS */}
-      <section id="skills" className="mb-28">
+      <section id="skills" className="mb-16 sm:mb-28">
 
-        <h2 className="mb-2 text-3xl font-semibold text-white">
+        <h2 className="mb-2 text-2xl font-semibold text-white sm:text-3xl">
           Skills
         </h2>
 
@@ -233,7 +233,7 @@ export default function Home() {
 
             <div
               key={group.category}
-              className="rounded-2xl border border-zinc-800 bg-zinc-900 p-6"
+              className="rounded-2xl border border-zinc-800 bg-zinc-900 p-5 sm:p-6"
             >
 
               <h3 className="mb-5 text-sm font-semibold uppercase tracking-widest text-green-300">
@@ -267,9 +267,9 @@ export default function Home() {
 
 
       {/* EDUCATION */}
-      <section id="education" className="mb-28">
+      <section id="education" className="mb-16 sm:mb-28">
 
-        <h2 className="mb-2 text-3xl font-semibold text-white">
+        <h2 className="mb-2 text-2xl font-semibold text-white sm:text-3xl">
           Education & Certifications
         </h2>
 
@@ -285,7 +285,7 @@ export default function Home() {
 
             <div
               key={item.school + item.degree}
-              className="relative rounded-2xl border border-zinc-800 bg-zinc-900 p-8"
+              className="relative rounded-2xl border border-zinc-800 bg-zinc-900 p-5 sm:p-8"
             >
 
               <div className="absolute left-0 top-0 h-full w-1 rounded-l-2xl bg-green-300"></div>
@@ -297,7 +297,7 @@ export default function Home() {
                 <div className="flex-1">
 
 
-                  <h3 className="text-2xl font-semibold text-white">
+                  <h3 className="text-xl font-semibold text-white sm:text-2xl">
                     {item.school}
                   </h3>
 
@@ -398,7 +398,7 @@ export default function Home() {
 
 
 
-        <div className="mt-4 flex justify-center gap-6">
+        <div className="mt-4 flex flex-wrap justify-center gap-4 sm:gap-6">
 
 
           <a
@@ -425,7 +425,7 @@ export default function Home() {
 
 
           <a
-            href="mailto:your@email.com"
+            href="mailto:anitaambrose28@example.com"
             className="text-green-300 hover:text-green-100"
           >
             Email

@@ -11,7 +11,7 @@ const projects = [
     description:
       "A local-first AI study helper that lets students upload course PDFs, ask questions about their material, and receive grounded answers with page references using retrieval-augmented generation.",
     tags: ["Next.js", "FastAPI", "Python", "RAG", "ChromaDB"],
-    github: "https://github.com/datnaijakid/ai_personal_tutor",
+    github: "https://prof-dotu.vercel.app/",
   },
 ];
 

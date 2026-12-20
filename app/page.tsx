@@ -13,6 +13,13 @@ const projects = [
     tags: ["Next.js", "FastAPI", "Python", "RAG", "ChromaDB"],
     github: "https://prof-dotu.vercel.app/",
   },
+  {
+    title: "UPEI SMCSS Website",
+    description:
+      "A campus community website for UPEI's Society for Math, Computing and Statistics, providing information about the society, events, resources, and locker rentals.",
+    tags: ["Next.js", "React", "Tailwind CSS", "TypeScript"],
+    github: "https://smcs-website-lime.vercel.app/",
+  },
 ];
 
 const skills = [

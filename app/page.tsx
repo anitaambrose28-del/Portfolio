@@ -68,6 +68,12 @@ const education = [
     date: "2025 - Present",
     status: "Current Second Year",
   },
+  {
+    school: "University of Prince Edward Island",
+    degree: "Dean's List — Computer Science",
+    date: "2025 - 2026",
+    status: "Academic Honours",
+  },
 
   {
     school: "University of Waterloo",
